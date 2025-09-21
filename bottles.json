@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "price": 20,
+    "weight": "12g",
+    "usableFor": "1 time use",
+    "suitableFor": "Cold only",
+    "image": "https://via.placeholder.com/150?text=Aquafina"
+  },
+  {
+    "id": 2,
+    "brand": "Evian",
+    "capacity": "1L",
+    "material": "Plastic",
+    "price": 80,
+    "weight": "22g",
+    "usableFor": "1 time use",
+    "suitableFor": "Cold only",
+    "image": "https://via.placeholder.com/150?text=Evian"
+  },
+  {
+    "id": 3,
+    "brand": "Swell",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "price": 2500,
+    "weight": "350g",
+    "usableFor": "5 years",
+    "suitableFor": "Hot & Cold",
+    "image": "https://via.placeholder.com/150?text=Swell"
+  },
+  {
+    "id": 4,
+    "brand": "Hydro Flask",
+    "capacity": "1.2L",
+    "material": "Stainless Steel",
+    "price": 3200,
+    "weight": "450g",
+    "usableFor": "7 years",
+    "suitableFor": "Hot & Cold",
+    "image": "https://via.placeholder.com/150?text=Hydro+Flask"
+  },
+  {
+    "id": 5,
+    "brand": "Nestlé Pure Life",
+    "capacity": "330ml",
+    "material": "Plastic",
+    "price": 15,
+    "weight": "10g",
+    "usableFor": "1 time use",
+    "suitableFor": "Cold only",
+    "image": "https://via.placeholder.com/150?text=Nestle+Pure+Life"
+  }
+]
